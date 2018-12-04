@@ -1,4 +1,4 @@
-# Guidelines for using fMRI_QC:
+# Guidelines for using fMRI_QC outputs:
  
 ## fMRI_QC provides a various amount of nifti images that can be used to identify problems in the data quality.  
 * The first one is the mean of all the images in the time series (fMRI_QC_MEAN_<yourfilename>.nii.gz). It will show you any obvious problems with the shape of the image, large amounts of ghosting, and some reconstruction problems.
